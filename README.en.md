@@ -15,3 +15,5 @@ InkPop is a Windows painting and image editor with familiar Photoshop workflows,
 ## Run on Windows
 
 [Download the Windows x64 portable ZIP](https://github.com/Mummy1fei/InkPop/releases/download/v2.0-v121/InkPop-V2.0-v121.zip). Extract the entire archive and run InkPop.exe. For pen pressure, manually add that executable to the application settings in your tablet driver, then start InkPop and test a brush stroke.
+
+[![InkPop](media/InkPop-v121-poster-v2.png)](media/InkPop-v121-poster-v2.png)
