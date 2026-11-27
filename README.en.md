@@ -1,5 +1,7 @@
 # InkPop
 
+[Browse the v121 source](https://github.com/Mummy1fei/InkPop-source/tree/932f31efbea5d4d12df4f18c845345252178860d) · [Distribution terms](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md)
+
 [中文](README.md) · English
 
 InkPop is built on [PhotoCraft v0.5.0](https://github.com/storytold/photocraft/releases/tag/v0.5.0), released on October 8, 2026. Development of InkPop began the following day.

@@ -1,5 +1,7 @@
 # InkPop
 
+[查看 v121 源码](https://github.com/Mummy1fei/InkPop-source/tree/932f31efbea5d4d12df4f18c845345252178860d) · [发行许可](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md)
+
 中文 · [English](README.en.md)
 
 InkPop 基于开源项目 [PhotoCraft v0.5.0](https://github.com/storytold/photocraft/releases/tag/v0.5.0) 开发。该版本发布于 2026 年 10 月 8 日，我们于次日开始开发 InkPop。
