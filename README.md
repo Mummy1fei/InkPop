@@ -16,4 +16,6 @@ InkPop 面向 Windows，广泛覆盖 Photoshop 常用的绘画和修图流程。
 
 [下载 Windows x64 便携 ZIP](https://github.com/Mummy1fei/InkPop/releases/download/v2.0-v121/InkPop-V2.0-v121.zip)，完整解压后双击 InkPop.exe。首次使用手绘板时，请在手绘板驱动的应用程序设置中手动添加该 InkPop.exe，再启动软件测试压感。
 
-[![InkPop](media/InkPop-v121-poster-v3.png)](media/InkPop-v121-poster-v3.png)
+Windows x64 下载包约 417 MiB。本机在独立用户配置下启动 v121，一次测得主窗口出现用时 0.47 秒，空文档窗口出现 5 秒后进程工作集约 270 MiB。实际结果随设备和文档变化。
+
+[![InkPop](media/InkPop-v121-poster-v4.png)](media/InkPop-v121-poster-v4.png)
