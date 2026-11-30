@@ -1,6 +1,8 @@
 # InkPop
 
-[查看 v121 源码](https://github.com/Mummy1fei/InkPop-source/tree/932f31efbea5d4d12df4f18c845345252178860d) · [发行许可](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md)
+[更新记录 / Changelog](CHANGELOG.md)
+
+[查看 v125 源码](https://github.com/Mummy1fei/InkPop-source/tree/v2.0-v125) · [发行许可](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md)
 
 中文 · [English](README.en.md)
 
@@ -16,7 +18,7 @@ InkPop 面向 Windows，广泛覆盖 Photoshop 常用的绘画和修图流程。
 
 ## Windows 便携版
 
-[下载 Windows x64 便携 ZIP](https://github.com/Mummy1fei/InkPop/releases/download/v2.0-v121/InkPop-V2.0-v121.zip)，完整解压后双击 InkPop.exe。首次使用手绘板时，请在手绘板驱动的应用程序设置中手动添加该 InkPop.exe，再启动软件测试压感。
+[下载 Windows x64 便携 ZIP](https://github.com/Mummy1fei/InkPop/releases/download/v2.0-v125/InkPop-V2.0-v125.zip)，完整解压后双击 InkPop.exe。首次使用手绘板时，请在手绘板驱动的应用程序设置中手动添加该 InkPop.exe，再启动软件测试压感。
 
 Windows x64 下载包约 417 MiB。本机在独立用户配置下启动 v121，一次测得主窗口出现用时 0.47 秒，空文档窗口出现 5 秒后进程工作集约 270 MiB。实际结果随设备和文档变化。
 
