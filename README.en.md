@@ -2,7 +2,7 @@
 
 [更新记录 / Changelog](CHANGELOG.md)
 
-[Browse the v125 source](https://github.com/Mummy1fei/InkPop-source/tree/v2.0-v125) · [Distribution terms](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md)
+[Browse the v148 source](https://github.com/Mummy1fei/InkPop-source/tree/v2.0-v148) · [Distribution terms](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md)
 
 [中文](README.md) · English
 
@@ -18,8 +18,8 @@ InkPop is a Windows painting and image editor with familiar Photoshop workflows,
 
 ## Run on Windows
 
-[Download the Windows x64 portable ZIP](https://github.com/Mummy1fei/InkPop/releases/download/v2.0-v125/InkPop-V2.0-v125.zip). Extract the entire archive and run InkPop.exe. For pen pressure, manually add that executable to the application settings in your tablet driver, then start InkPop and test a brush stroke.
+[Download the Windows x64 portable ZIP](https://github.com/Mummy1fei/InkPop/releases/download/v2.0-v148/InkPop-V2.0-v148.zip). Extract the entire archive and run InkPop.exe. For pen pressure, manually add that executable to the application settings in your tablet driver, then start InkPop and test a brush stroke.
 
-The Windows x64 download is 417 MiB. In one local run with an isolated profile, the main window appeared in 0.47 s. Five seconds later, with no document open, the process working set was 270 MiB. Results vary by device and document.
+The Windows x64 download is approximately 435 MiB. In one local v121 run with an isolated profile, the main window appeared in 0.47 s. Five seconds later, with no document open, the process working set was 270 MiB. Results vary by device and document.
 
 [![InkPop](media/InkPop-v121-poster-v4.png)](media/InkPop-v121-poster-v4.png)
