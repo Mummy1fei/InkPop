@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Русский](README.ru.md)
 
-[更新记录](CHANGELOG.md) · [发行页](https://github.com/Mummy1fei/InkPop/releases/latest) · [源码](https://github.com/Mummy1fei/InkPop-source)
+[更新记录](CHANGELOG.md) · [发行页](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop 是基于 PhotoCraft v0.5.0 开发的 Windows 绘画与图像编辑软件。它支持熟悉的 Photoshop 工作流程，包括 PSD 编辑、选区、图层与蒙版、调整图层、自由变换、智能对象和智能滤镜。
 
@@ -34,7 +34,7 @@ InkPop 是基于 PhotoCraft v0.5.0 开发的 Windows 绘画与图像编辑软件
 - **镜头模糊。** 在照片上点选焦点，调节焦点范围、模糊量和散景高光增强，选择圆形、六边形或八边形散景。
 - **光学与光晕。** 调节固定画面边缘的中心扭曲、晕影和红蓝径向色差。胶片红晕、镜头柔光与横向拉丝可以叠加，并可调节光晕半径及高光阈值。
 
-胶片配置由 Fotufilm 衍生，适用 CC BY-SA 4.0。详见[来源、署名与修改说明](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt)。
+胶片配置由 Fotufilm 衍生，适用 CC BY-SA 4.0。详见[来源、署名与修改说明](licenses/fotufilm/NOTICE.txt)。
 
 [![InkPop Camera Raw 的胶片模拟界面](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -44,6 +44,6 @@ InkPop 是基于 PhotoCraft v0.5.0 开发的 Windows 绘画与图像编辑软件
 
 *光学效果 · 胶片红晕、镜头柔光和横向拉丝*
 
-## 源码与许可
+## 许可与署名
 
-基于 [PhotoCraft v0.5.0](https://github.com/storytold/photocraft/releases/tag/v0.5.0)。 [InkPop 发行条款](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [第三方署名](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md) · [版权声明](https://github.com/Mummy1fei/InkPop-source/blob/main/NOTICE)。
+基于 [PhotoCraft v0.5.0](https://github.com/storytold/photocraft/releases/tag/v0.5.0)。 [InkPop 发行条款](LICENSE-InkPop.md) · [第三方署名](ATTRIBUTION.md) · [版权声明](NOTICE)。

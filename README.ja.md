@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Русский](README.ru.md)
 
-[変更履歴](CHANGELOG.md) · [リリースとチェックサム](https://github.com/Mummy1fei/InkPop/releases/latest) · [ソースコード](https://github.com/Mummy1fei/InkPop-source)
+[変更履歴](CHANGELOG.md) · [リリースとチェックサム](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop は PhotoCraft v0.5.0 をベースにした Windows 向けペイント・画像編集ソフトウェアです。PSD 編集、選択範囲、レイヤーとマスク、調整レイヤー、自由変形、スマートオブジェクトとスマートフィルターなど、Photoshop で馴染みのある操作に対応します。
 
@@ -32,7 +32,7 @@ Photoshop の ABR ブラシと TPL 描画ツールプリセットを読み込み
 - **レンズぼかし.** 画像をクリックして焦点を指定し、焦点範囲、ぼかし量、ボケのハイライト強調を調整できます。ボケの形状は円形、六角形、八角形から選べます。
 - **光学とグロー.** 画像の端を固定したまま中央の歪みを調整し、周辺光量と赤・青の放射状色収差も設定できます。フィルムハレーション、レンズブルーム、水平の光条は組み合わせ可能で、半径とハイライトのしきい値を調整できます。
 
-Fotufilm 由来のプロファイルには CC BY-SA 4.0 が適用されます。 [出典、クレジット、改変内容](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt).
+Fotufilm 由来のプロファイルには CC BY-SA 4.0 が適用されます。 [出典、クレジット、改変内容](licenses/fotufilm/NOTICE.txt).
 
 [![フィルムシミュレーション · サムネイル、お気に入り、微調整](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -42,4 +42,4 @@ Fotufilm 由来のプロファイルには CC BY-SA 4.0 が適用されます。
 
 *光学効果 · フィルムハレーション、レンズブルーム、水平の光条*
 
-[配布条件](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [サードパーティのクレジット](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md)
+[配布条件](LICENSE-InkPop.md) · [サードパーティのクレジット](ATTRIBUTION.md)

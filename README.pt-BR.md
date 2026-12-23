@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · **Português do Brasil** · [Русский](README.ru.md)
 
-[Histórico de alterações](CHANGELOG.md) · [Versão e somas de verificação](https://github.com/Mummy1fei/InkPop/releases/latest) · [Código-fonte](https://github.com/Mummy1fei/InkPop-source)
+[Histórico de alterações](CHANGELOG.md) · [Versão e somas de verificação](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop é um editor de pintura e imagens para Windows baseado no PhotoCraft v0.5.0. Compatível com fluxos de trabalho familiares do Photoshop, inclui edição de PSD, seleções, camadas e máscaras, camadas de ajuste, transformação livre, objetos inteligentes e filtros inteligentes.
 
@@ -32,7 +32,7 @@ Importe pincéis ABR e predefinições TPL de ferramentas de pintura do Photosho
 - **Desfoque de lente.** Clique na foto para definir o ponto de foco. Ajuste a faixa de foco, a intensidade do desfoque e o realce das luzes do bokeh. Escolha entre bokeh circular, hexagonal ou octogonal.
 - **Óptica e brilho.** Ajuste a distorção central com bordas fixas, a vinheta e a aberração cromática radial vermelha e azul. Combine o halo de filme, a difusão da lente e os rastros horizontais de luz. O raio e o limiar das altas luzes são ajustáveis.
 
-Os perfis derivados do Fotufilm têm licença CC BY-SA 4.0. [Origem, atribuição e modificações](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt).
+Os perfis derivados do Fotufilm têm licença CC BY-SA 4.0. [Origem, atribuição e modificações](licenses/fotufilm/NOTICE.txt).
 
 [![Simulação de filme · Miniaturas, favoritos e ajustes finos](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -42,4 +42,4 @@ Os perfis derivados do Fotufilm têm licença CC BY-SA 4.0. [Origem, atribuiçã
 
 *Óptica · Halo de filme, difusão de lente e rastros horizontais de luz*
 
-[Termos de distribuição](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [Créditos de terceiros](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md)
+[Termos de distribuição](LICENSE-InkPop.md) · [Créditos de terceiros](ATTRIBUTION.md)

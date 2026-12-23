@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español** · [Português do Brasil](README.pt-BR.md) · [Русский](README.ru.md)
 
-[Historial de cambios](CHANGELOG.md) · [Versión y sumas de comprobación](https://github.com/Mummy1fei/InkPop/releases/latest) · [Código fuente](https://github.com/Mummy1fei/InkPop-source)
+[Historial de cambios](CHANGELOG.md) · [Versión y sumas de comprobación](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop es un editor de pintura e imágenes para Windows basado en PhotoCraft v0.5.0. Admite flujos de trabajo familiares de Photoshop con edición de PSD, selecciones, capas y máscaras, capas de ajuste, transformación libre, objetos inteligentes y filtros inteligentes.
 
@@ -32,7 +32,7 @@ Importa pinceles ABR y ajustes preestablecidos TPL de herramientas de pintura de
 - **Desenfoque de lente.** Haz clic en la foto para fijar el punto de enfoque. Ajusta el rango de enfoque, la intensidad del desenfoque y el realce de las luces del bokeh. Elige un bokeh circular, hexagonal u octogonal.
 - **Óptica y brillo.** Ajusta la distorsión central con bordes fijos, el viñeteado y la aberración cromática radial roja y azul. Combina la halación de película, la difusión de lente y las estelas de luz horizontales. Puedes regular el radio y el umbral de las altas luces.
 
-Los perfiles derivados de Fotufilm se distribuyen bajo CC BY-SA 4.0. [Fuente, atribución y modificaciones](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt).
+Los perfiles derivados de Fotufilm se distribuyen bajo CC BY-SA 4.0. [Fuente, atribución y modificaciones](licenses/fotufilm/NOTICE.txt).
 
 [![Simulación de película · Miniaturas, favoritos y ajustes finos](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -42,4 +42,4 @@ Los perfiles derivados de Fotufilm se distribuyen bajo CC BY-SA 4.0. [Fuente, at
 
 *Óptica · Halación de película, difusión de lente y estelas de luz horizontales*
 
-[Condiciones de distribución](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [Atribuciones de terceros](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md)
+[Condiciones de distribución](LICENSE-InkPop.md) · [Atribuciones de terceros](ATTRIBUTION.md)

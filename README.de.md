@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Русский](README.ru.md)
 
-[Änderungsprotokoll](CHANGELOG.md) · [Release und Prüfsummen](https://github.com/Mummy1fei/InkPop/releases/latest) · [Quellcode](https://github.com/Mummy1fei/InkPop-source)
+[Änderungsprotokoll](CHANGELOG.md) · [Release und Prüfsummen](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop ist ein Mal- und Bildbearbeitungsprogramm für Windows auf Basis von PhotoCraft v0.5.0. Es unterstützt vertraute Photoshop-Arbeitsabläufe mit PSD-Dateien, Auswahlen, Ebenen und Masken, Einstellungsebenen, freiem Transformieren, Smartobjekten und Smartfiltern.
 
@@ -32,7 +32,7 @@ Photoshop-Pinsel im ABR-Format und Malwerkzeug-Vorgaben im TPL-Format importiere
 - **Objektivunschärfe.** Fokuspunkt im Foto anklicken und Fokusbereich, Unschärfestärke und Verstärkung der Bokeh-Lichter einstellen. Die Bokeh-Form kann rund, sechseckig oder achteckig sein.
 - **Optik und Leuchteffekte.** Verzerrung der Bildmitte bei festen Bildrändern, Vignettierung und radiale Rot-Blau-Farbsäume einstellen. Filmhalation, Objektivglühen und horizontale Lichtstreifen lassen sich kombinieren. Radius und Lichterschwelle sind einstellbar.
 
-Die von Fotufilm abgeleiteten Profile stehen unter CC BY-SA 4.0. [Herkunft, Namensnennung und Änderungen](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt).
+Die von Fotufilm abgeleiteten Profile stehen unter CC BY-SA 4.0. [Herkunft, Namensnennung und Änderungen](licenses/fotufilm/NOTICE.txt).
 
 [![Filmsimulation · Vorschauen, Favoriten und Feinabstimmung](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -42,4 +42,4 @@ Die von Fotufilm abgeleiteten Profile stehen unter CC BY-SA 4.0. [Herkunft, Name
 
 *Optik · Filmhalation, Objektivglühen und horizontale Lichtstreifen*
 
-[Vertriebsbedingungen](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [Drittanbieter-Nachweise](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md)
+[Vertriebsbedingungen](LICENSE-InkPop.md) · [Drittanbieter-Nachweise](ATTRIBUTION.md)

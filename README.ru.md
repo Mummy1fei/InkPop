@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · **Русский**
 
-[История изменений](CHANGELOG.md) · [Выпуск и контрольные суммы](https://github.com/Mummy1fei/InkPop/releases/latest) · [Исходный код](https://github.com/Mummy1fei/InkPop-source)
+[История изменений](CHANGELOG.md) · [Выпуск и контрольные суммы](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop — редактор изображений и программа для рисования под Windows на базе PhotoCraft v0.5.0. Поддерживаются привычные по Photoshop операции с PSD, выделениями, слоями и масками, корректирующими слоями, свободным трансформированием, смарт-объектами и смарт-фильтрами.
 
@@ -32,7 +32,7 @@ InkPop — редактор изображений и программа для 
 - **Размытие объектива.** Выберите точку фокусировки щелчком по фотографии. Настройте диапазон фокуса, силу размытия и усиление бликов боке. Доступны круглая, шестиугольная и восьмиугольная формы боке.
 - **Оптика и свечение.** Настройте искажение центра при неподвижных краях, виньетирование и радиальную красно-синюю хроматическую аберрацию. Плёночные ореолы, мягкое свечение объектива и горизонтальные световые полосы можно сочетать. Радиус и порог светлых участков настраиваются.
 
-Для профилей на основе Fotufilm действует лицензия CC BY-SA 4.0. [Источник, авторство и изменения](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt).
+Для профилей на основе Fotufilm действует лицензия CC BY-SA 4.0. [Источник, авторство и изменения](licenses/fotufilm/NOTICE.txt).
 
 [![Имитация плёнки · Миниатюры, избранное и тонкая настройка](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -42,4 +42,4 @@ InkPop — редактор изображений и программа для 
 
 *Оптика · Плёночные ореолы, свечение объектива и горизонтальные световые полосы*
 
-[Условия распространения](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [Сведения о сторонних компонентах](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md)
+[Условия распространения](LICENSE-InkPop.md) · [Сведения о сторонних компонентах](ATTRIBUTION.md)

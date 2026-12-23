@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Русский](README.ru.md)
 
-[Changelog](CHANGELOG.md) · [Releases](https://github.com/Mummy1fei/InkPop/releases/latest) · [Source code](https://github.com/Mummy1fei/InkPop-source)
+[Changelog](CHANGELOG.md) · [Releases](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop is a Windows painting and image editor built on PhotoCraft v0.5.0. It supports familiar Photoshop workflows for PSD editing, selections, layers and masks, adjustment layers, Free Transform, Smart Objects, and Smart Filters.
 
@@ -34,7 +34,7 @@ Work with layers, masks, and Smart Objects in PSD files. Use Free Transform to r
 - **Lens blur.** Click the photo to set focus, adjust the focus range, blur amount, and bokeh highlight boost, and choose circular, hexagonal, or octagonal bokeh.
 - **Optics and glow.** Adjust center distortion with fixed image edges, vignetting, and red/blue radial chromatic aberration. Combine film halation, lens bloom, and horizontal light streaks, with controls for glow radius and highlight threshold.
 
-The film profiles are adapted from Fotufilm under CC BY-SA 4.0. See the [source, attribution, and adaptation notice](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt).
+The film profiles are adapted from Fotufilm under CC BY-SA 4.0. See the [source, attribution, and adaptation notice](licenses/fotufilm/NOTICE.txt).
 
 [![InkPop Camera Raw Film Simulation panel](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -44,6 +44,6 @@ The film profiles are adapted from Fotufilm under CC BY-SA 4.0. See the [source,
 
 *Optics · Film halation, lens bloom, and horizontal light streaks*
 
-## Source and licenses
+## Licenses and credits
 
-Built on [PhotoCraft v0.5.0](https://github.com/storytold/photocraft/releases/tag/v0.5.0). [InkPop distribution terms](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [Third-party attribution](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md) · [Notices](https://github.com/Mummy1fei/InkPop-source/blob/main/NOTICE).
+Built on [PhotoCraft v0.5.0](https://github.com/storytold/photocraft/releases/tag/v0.5.0). [InkPop distribution terms](LICENSE-InkPop.md) · [Third-party attribution](ATTRIBUTION.md) · [Notices](NOTICE).

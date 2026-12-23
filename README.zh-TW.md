@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Русский](README.ru.md)
 
-[更新記錄](CHANGELOG.md) · [發行頁與校驗值](https://github.com/Mummy1fei/InkPop/releases/latest) · [原始碼](https://github.com/Mummy1fei/InkPop-source)
+[更新記錄](CHANGELOG.md) · [發行頁與校驗值](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop 是以 PhotoCraft v0.5.0 為基礎的 Windows 繪畫與影像編輯軟體。提供熟悉的 Photoshop 工作流程，包括 PSD 編輯、選取範圍、圖層與遮色片、調整圖層、任意變形、智慧型物件與智慧型濾鏡。
 
@@ -32,7 +32,7 @@ InkPop 是以 PhotoCraft v0.5.0 為基礎的 Windows 繪畫與影像編輯軟體
 - **鏡頭模糊.** 在影像中選取焦點，調整對焦範圍、模糊量與散景亮部增強，選擇圓形、六邊形或八邊形散景。
 - **光學與光暈.** 固定畫面邊緣並扭曲中心，可調整暈影和紅藍徑向色差。底片紅暈、鏡頭柔光與水平光跡可疊加，也可調整光暈半徑與亮部閾值。
 
-Fotufilm 設定衍生自原始色彩表，採用 CC BY-SA 4.0 授權。 [來源、署名與修改說明](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt).
+Fotufilm 設定衍生自原始色彩表，採用 CC BY-SA 4.0 授權。 [來源、署名與修改說明](licenses/fotufilm/NOTICE.txt).
 
 [![底片模擬 · 縮圖、收藏與微調](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -42,4 +42,4 @@ Fotufilm 設定衍生自原始色彩表，採用 CC BY-SA 4.0 授權。 [來源�
 
 *光學效果 · 底片紅暈、鏡頭柔光和水平光跡*
 
-[發行條款](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [第三方署名](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md)
+[發行條款](LICENSE-InkPop.md) · [第三方署名](ATTRIBUTION.md)

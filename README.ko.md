@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Русский](README.ru.md)
 
-[변경 기록](CHANGELOG.md) · [릴리스 및 체크섬](https://github.com/Mummy1fei/InkPop/releases/latest) · [소스 코드](https://github.com/Mummy1fei/InkPop-source)
+[변경 기록](CHANGELOG.md) · [릴리스 및 체크섬](https://github.com/Mummy1fei/InkPop/releases/latest)
 
 InkPop은 PhotoCraft v0.5.0을 기반으로 만든 Windows용 드로잉 및 이미지 편집기입니다. PSD 편집, 선택 영역, 레이어와 마스크, 조정 레이어, 자유 변형, 고급 개체 및 고급 필터 등 익숙한 Photoshop 작업 방식을 지원합니다.
 
@@ -32,7 +32,7 @@ Photoshop ABR 브러시와 TPL 페인팅 도구 프리셋을 가져오고 혼합
 - **렌즈 흐림.** 사진을 클릭하여 초점을 지정합니다. 초점 범위, 흐림 강도, 보케 하이라이트를 조절하고 원형, 육각형, 팔각형 보케를 선택할 수 있습니다.
 - **광학 및 빛 번짐.** 가장자리를 고정한 채 중심부 왜곡을 조정하고 비네팅과 적색·청색의 방사형 색수차를 제어합니다. 필름 할레이션, 렌즈 블룸, 수평 빛줄기를 결합하고 반경과 하이라이트 임계값을 조절할 수 있습니다.
 
-Fotufilm 기반 프로필에는 CC BY-SA 4.0이 적용됩니다. [출처, 저작자 표기 및 변경 사항](https://github.com/Mummy1fei/InkPop-source/blob/main/crates/algo/assets/fotufilm/NOTICE.txt).
+Fotufilm 기반 프로필에는 CC BY-SA 4.0이 적용됩니다. [출처, 저작자 표기 및 변경 사항](licenses/fotufilm/NOTICE.txt).
 
 [![필름 시뮬레이션 · 썸네일, 즐겨찾기, 미세 조정](media/inkpop-film-library.png)](media/inkpop-film-library.png)
 
@@ -42,4 +42,4 @@ Fotufilm 기반 프로필에는 CC BY-SA 4.0이 적용됩니다. [출처, 저작
 
 *광학 효과 · 필름 할레이션, 렌즈 블룸, 수평 빛줄기*
 
-[배포 조건](https://github.com/Mummy1fei/InkPop-source/blob/main/LICENSE-InkPop.md) · [서드파티 표기](https://github.com/Mummy1fei/InkPop-source/blob/main/ATTRIBUTION.md)
+[배포 조건](LICENSE-InkPop.md) · [서드파티 표기](ATTRIBUTION.md)
