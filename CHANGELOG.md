@@ -1,5 +1,62 @@
 # InkPop 更新记录 / Changelog
 
+## v159 · 2026-12-22
+
+- 改善反复叠涂的油画厚度累积，保留笔道内部纹理。湿底交叠处按水分、颜料和笔刷载色混合，浅水模式只拾取悬浮颜料。
+- Repeated oil strokes retain more texture as paint builds up. Wet overlaps mix according to moisture, pigment, and brush load. Shallow-water pickup uses suspended pigment.
+
+## v158 · 2026-12-21
+
+- 自然笔触可沿轨迹铺开采样笔尖，可单独启用三维刷毛。持久湿颜料与浅水流动同时开启时，可选择抬笔后自动流动。
+- Natural strokes can lay a sampled tip along the path and use optional 3D bristles. With persistent wet paint and shallow-water flow enabled, paint can continue flowing after pen-up.
+
+## v157 · 2026-12-21
+
+- 新增浅水流动与颜料沉积，可手动推进 4 秒。PCraft 保存流动和沉积状态，满足条件的推进可由 GPU 计算。
+- Added shallow-water flow and pigment deposition with a four-second advance control. PCraft saves flow and deposition state, and eligible simulations can run on the GPU.
+
+## v156 · 2026-12-21
+
+- 自然油画笔与混合器画笔可在同层接续持久湿颜料，PCraft 保存浮点厚度和水分。普通固定硬圆笔支持连续覆盖，符合条件时可用 GPU。
+- Natural oil brushes and the Mixer Brush can share persistent wet paint on a layer. PCraft stores floating-point height and moisture. Fixed hard round brushes use continuous coverage, with GPU processing for eligible strokes.
+
+## v155 · 2026-12-21
+
+- F5 自然笔触加入油画模式和厚度调节。可另存新画笔，或只更新当前自定义预设的自然设置。
+- F5 Natural Strokes adds oil mode and a thickness control. Save a new brush or update only the natural-stroke settings of the current custom preset.
+
+## v154 · 2026-12-21
+
+- 自然笔触默认保留笔尖轮廓，自动收尖从 0% 开始并可手动调整。预览改用恒压显示笔尖边缘。
+- Natural Strokes preserves tip shape by default, with adjustable auto-taper starting at 0%. The preview uses constant pressure to show tip edges.
+
+## v153 · 2026-12-21
+
+- 普通画笔在 F5 中加入自然笔触，可调湿度、载色和拖色，支持双纹理、动态间距、速度平滑、颜料累积和简化笔束。
+- Ordinary brushes gain Natural Strokes in F5 with wetness, load, and mix controls, plus dual textures, dynamic spacing, speed smoothing, paint buildup, and simplified bristle bundles.
+
+## v152 · 2026-12-18
+
+- 新建调整图层时，活动选区自动成为可编辑蒙版并保留羽化。形状工具可独立启用填充与描边。
+- New adjustment layers turn the active selection into an editable mask and preserve feathering. Shape fill and stroke can be enabled independently.
+
+## v151 · 2026-12-17
+
+- 自由变换可在框内拖动。工具栏可浮动、复位和跨重启保留位置，右栏图标可增删与排序。
+- 图层不透明度和填充弹窗按下即更新。Camera Raw 滚动条保持固定宽度，替换颜色可从画布吸色。
+- Drag inside the Free Transform box to move it. The floating toolbar can be repositioned, restored, and kept across restarts. Right-side shortcuts can be added, removed, and reordered.
+- Layer opacity and fill update on press. Camera Raw keeps its scrollbar width fixed, and Replace Color can sample from the canvas.
+
+## v150 · 2026-12-16
+
+- 最近文件卡片的主题高亮覆盖缩略图与文件名。形状选项栏加入形状、路径、像素模式及填充、描边、尺寸、对齐和路径组件操作。
+- The recent-file highlight covers both the thumbnail and file name. Shape options add Shape, Path, and Pixels modes plus fill, stroke, sizing, alignment, and path-component operations.
+
+## v149 · 2026-12-16
+
+- 最近文件缩略图新增圆角主题强调描边，指针在卡片之间移动时平滑过渡，离开后淡出。
+- Recent-file thumbnails gain a rounded theme accent that moves smoothly between cards and fades when the pointer leaves.
+
 ## v148 · 2026-12-15
 
 - Camera Raw 的胶片库改为微调下方的两列照片缩略图，六组可独立折叠。直方图下新增置顶收藏栏，清空搜索会恢复原分组状态。侧栏把色彩空间和 LUT 移到末尾，预设改用书签图标。
